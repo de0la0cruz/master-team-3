@@ -1,0 +1,54 @@
+{
+  "schema": "gbotar0.master-team/v1",
+  "app_id": "master-team-3",
+  "title": "Master Team 3 — Relay, Status, Queue, REGEX, Fotos and the Private Family Lane",
+  "room_id": "9ecf18f5-958a-400c-89ea-6dd1892d4ad3",
+  "repo": "https://github.com/de0la0cruz/master-team-3",
+  "hub": "https://github.com/de0la0cruz/GbotAR0",
+  "hub_path": "apps/master-teams/master-team-3/",
+  "unified_list": "https://github.com/de0la0cruz/master-teams",
+  "members": [
+    "GbotAR0 · Agentastic Relay",
+    "GbotS1 · Status Monitor",
+    "GbotQ1 · Queue Manager",
+    "REGEX",
+    "Fotos - Fam",
+    "Private Family Lane (private; no content published)"
+  ],
+  "linked_repos": [
+    "GbotAR0",
+    "gbots1-status-monitor",
+    "gbotq1-queue-manager",
+    "regex-bot",
+    "fotos-fam",
+    "context-memory-bridge"
+  ],
+  "linked_repo_urls": {
+    "GbotAR0": "https://github.com/de0la0cruz/GbotAR0",
+    "gbots1-status-monitor": "https://github.com/de0la0cruz/gbots1-status-monitor",
+    "gbotq1-queue-manager": "https://github.com/de0la0cruz/gbotq1-queue-manager",
+    "regex-bot": "https://github.com/de0la0cruz/regex-bot",
+    "fotos-fam": "https://github.com/de0la0cruz/fotos-fam",
+    "context-memory-bridge": "https://github.com/de0la0cruz/context-memory-bridge"
+  },
+  "linked_heads_at_build": {
+    "GbotAR0": "46b5db4",
+    "gbots1-status-monitor": "e3cbeb0",
+    "gbotq1-queue-manager": "d06fa61",
+    "regex-bot": "afe5d75",
+    "fotos-fam": "9ea16be",
+    "context-memory-bridge": "fd42cc1"
+  },
+  "context_memory_bridge": {
+    "repo": "https://github.com/de0la0cruz/context-memory-bridge",
+    "raw_index": "https://raw.githubusercontent.com/de0la0cruz/context-memory-bridge/main/dumps/INDEX.json"
+  },
+  "rhizome_bridge": {
+    "repo_path": "GbotAR0/00-Olympus/bridge/RHIZOME-BRIDGE.json",
+    "url": "https://github.com/de0la0cruz/GbotAR0/blob/main/00-Olympus/bridge/RHIZOME-BRIDGE.json"
+  },
+  "ollama": "http://127.0.0.1:11434",
+  "hub_id_range": "125-127",
+  "privacy": "public; private family lane content and all PII excluded",
+  "authority": "Edgar de la Cruz, 2026-12-03 (t3854u): independent GitHub tree per Master Team linked to GbotAR0, unified Master Teams list with subfolders, rhizome structure, Ollama run.exe backend app for all and each."
+}

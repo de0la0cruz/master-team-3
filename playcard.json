@@ -1,0 +1,41 @@
+{
+  "schema": "gbotar0.playcard/v1",
+  "bot": "GbotAR0 · Agentastic Relay",
+  "app_id": "master-team-3",
+  "repo": "https://github.com/de0la0cruz/master-team-3",
+  "visibility": "public",
+  "ollama": "http://127.0.0.1:11434",
+  "room_id": "9ecf18f5-958a-400c-89ea-6dd1892d4ad3",
+  "hub_id_range": "125-127",
+  "owner_commands": [
+    {
+      "cmd": "master-team-3: status",
+      "desc": "Live HEADs + ledger tips for every team repo"
+    },
+    {
+      "cmd": "master-team-3: sync-check",
+      "desc": "Verify rhizome links and member repo health"
+    },
+    {
+      "cmd": "master-team-3: ask <question>",
+      "desc": "Ask local Ollama grounded in the team context"
+    }
+  ],
+  "bot_commands": [
+    {
+      "id": 125,
+      "cmd": "mt3.status",
+      "desc": "./run.exe --status"
+    },
+    {
+      "id": 126,
+      "cmd": "mt3.sync-check",
+      "desc": "./run.exe --sync-check (plus --scan and --verify gates)"
+    },
+    {
+      "id": 127,
+      "cmd": "mt3.ollama <prompt>",
+      "desc": "./run.exe --ollama \"<prompt>\""
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "gbotar0.claude-backend-pointer/v1",
+  "app": "bot-repos/master-team-3",
+  "host": "box",
+  "enabled": true,
+  "bridge_app": "/workspace/GbotAR0/apps/claude-backend-bridge",
+  "rhizome_bridge": "/workspace/GbotAR0/00-Olympus/bridge/RHIZOME-BRIDGE.json",
+  "realtime_feed": "/workspace/GbotAR0/00-Olympus/bridge/claude-actions.jsonl",
+  "cosmos_ledger": "/workspace/GbotAR0/apps/claude-backend-bridge/ledger/cosmos_chain.jsonl",
+  "chain_id": "claude-bridge-ledger-1",
+  "updated_at": "2026-12-04T00:58:50Z",
+  "last_action": {
+    "actionId": "act-claude-20261204T005850465368Z",
+    "timestamp": "2026-12-04T00:58:50Z",
+    "host": "box",
+    "hook_event": "postToolUse",
+    "tool_name": "Shell",
+    "session_id": "",
+    "cwd": "/home/box/.claude",
+    "summary": "On 2026-12-04, Claude Code on box triggered postToolUse (tool=Shell) and propagated the event across all wired apps."
+  }
+}

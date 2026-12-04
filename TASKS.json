@@ -1,0 +1,43 @@
+{
+  "schema": "biolama.tasks/v1",
+  "app_id": "master-team-3",
+  "updated_at": "2026-12-04T00:58:56Z",
+  "tasks": [
+    {
+      "id": "master-team-3-T01",
+      "title": "Build independent public tree with run.exe backend app",
+      "status": "done",
+      "owner": "GbotAR0 · Agentastic Relay"
+    },
+    {
+      "id": "master-team-3-T02",
+      "title": "Double-ledger Cosmos init (height 0 action + height 1 summary)",
+      "status": "done",
+      "owner": "GbotAR0 · Agentastic Relay"
+    },
+    {
+      "id": "master-team-3-T03",
+      "title": "Zero-secret / zero-PII scan CLEAN",
+      "status": "done",
+      "owner": "GbotAR0 · Agentastic Relay"
+    },
+    {
+      "id": "master-team-3-T04",
+      "title": "Link into GbotAR0 apps/master-teams + hub-index + RHIZOME-BRIDGE",
+      "status": "in_progress",
+      "owner": "GbotAR0 · Agentastic Relay"
+    },
+    {
+      "id": "master-team-3-T05",
+      "title": "4-host fast-forward (Studio, Mini, Air, Box) + iCloud delta sync",
+      "status": "in_progress",
+      "owner": "GbotAR0 · Agentastic Relay"
+    },
+    {
+      "id": "master-team-3-T06",
+      "title": "Apply ElevenLabs Creator Chrome voice standard to all team video/podcast output",
+      "status": "standing",
+      "owner": "GbotAR0 · Agentastic Relay"
+    }
+  ]
+}
